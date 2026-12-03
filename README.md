@@ -76,9 +76,7 @@ This Privacy Policy may be updated in the future. We will notify you by updating
 
 ## 7. Contact Us
 
-For any questions or concerns about this Privacy Policy, please contact us:
-
-**Email:** [freegamesforkids0+YOJOHelp@gmail.com]  
+For any questions or concerns about this Privacy Policy or visit our website
 
 ---
 
